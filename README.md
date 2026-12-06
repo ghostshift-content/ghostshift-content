@@ -55,9 +55,7 @@ Further reports are in coordinated disclosure and will be listed once the vendor
 
 ## What I'm building 🛠️
 
-**[SecForge](https://github.com/ghostshift-content/secforge)** — *Map once, hunt anywhere.* A self-contained white-box security workbench. It freezes a snapshot of any codebase, maps it into a cited knowledge graph of features, entry points, roles and permissions (an agentic Lead reads the frozen source with read-only tools and every claim is proven back to a `file:line`), renders an access matrix per feature showing who can and cannot reach each endpoint, and then runs feature-by-feature assessments where every finding is corroborated by a deterministic rule. Zero npm dependencies, runs on loopback, nothing leaves your machine.
-
-<a href="https://github.com/ghostshift-content/secforge"><img src="https://raw.githubusercontent.com/ghostshift-content/secforge/main/docs/images/06-map-feature-map-access-matrix.png" alt="SecForge access matrix" width="100%"></a>
+**SecForge** *(private)* — *Map once, hunt anywhere.* A self-contained white-box security workbench. It freezes a snapshot of any codebase, maps it into a cited knowledge graph of features, entry points, roles and permissions (an agentic Lead reads the frozen source with read-only tools and every claim is proven back to a `file:line`), renders an access matrix per feature showing who can and cannot reach each endpoint, and then runs feature-by-feature assessments where every finding is corroborated by a deterministic rule. Zero npm dependencies, runs on loopback, nothing leaves your machine.
 
 ## How I work 🔍
 
